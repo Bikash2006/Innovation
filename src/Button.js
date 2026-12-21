@@ -5,7 +5,7 @@ export default function Button() {
     <div>
     <button style={{
       color: 'blue',
-      backgroundColor: 'red',
+      backgroundColor: 'yellow',
       borderRadius: '10px'
     }}>Sign Up</button>
     </div>

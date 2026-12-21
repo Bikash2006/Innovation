@@ -13,7 +13,7 @@ export default function App() {
       <Button/>
       <Footer/>
 
-    <h1>Innovation</h1>
+    {/* <h1>Innovation</h1> */}
     </div>
     
   )
