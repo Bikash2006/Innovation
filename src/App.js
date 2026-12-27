@@ -8,6 +8,13 @@ import Student from './Student'
 import Product from './Product'
 import Daraz from './Daraz'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import DetailPage from './DetailPage'
+import Rendering from './Rendering'
+import DarazDetailPage from './DarazDetailPage'
+import StudentForm from './StudentDetails'
+import State from './State' 
+import Popup from './Popup'
+import DarazPopup from './DarazPopup'
 
 export default function App() {
   return (
@@ -20,12 +27,21 @@ export default function App() {
 
 
     // {/* <h1>Innovation</h1> */}
-    // // </div>
+    // </div>
+    
 
     <BrowserRouter>
     <Routes>
-      <Route path='/' element={<Daraz/>}/>
+      <Route path='/' element={<Product/>}/>
       <Route path='/home' element={<Footer/>}/>
+      <Route path='/detail-page' element={<DetailPage/>}/>
+      <Route path='/render' element={<Rendering/>}/>
+      <Route path='/daraz' element={<Daraz/>}/>
+      <Route path='/daraz-detail' element={<DarazDetailPage/>}/>
+      <Route path='/student-form' element={<StudentForm/>} />
+      <Route path='/state' element={<State/>}/>
+      <Route path='/popup' element= {<Popup/>}/>
+      <Route path='/darazpopup' element= {<DarazPopup/>}/>
     </Routes>
     </BrowserRouter>
     

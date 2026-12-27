@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function Daraz() {
 
@@ -104,7 +105,7 @@ export default function Daraz() {
   return (
     <div style ={{ display:"grid", gridTemplateColumns: "repeat(6, 1fr)", rowGap: "10px",   columnGap: "0px"}}>
       {cards.map((cards)=>(
-        <div style={{height:"50vh", width:"200px", border: "1px solid #c8c2c2"}}>
+        <div style={{height:"55vh", width:"200px", border: "1px solid #c8c2c2"}}>
         <img src={cards.image} style={{height:"30vh", width:"100%"}}/>
         <div style={{display:"flex", alignContent:"center"}}>
         <p style={{height:"20px", width:"30px", fontSize:"14px", fontWeight:"bold", border:"1px solid white", backgroundColor:"#F85606", color:"white"}}>{cards.offer}</p>
@@ -114,6 +115,7 @@ export default function Daraz() {
         <h2 style={{color:"#F85606", fontSize:"18px", margin: 0, lineHeight:"0px"}}>{cards.price}</h2>
         <h6 style={{color:"#969292", fontSize:"10px", lineHeight:"0px"}}>{cards.discount}</h6>
         <p style={{fontSize:"12px", margin: 0, lineHeight:"0px"}}>{cards.sold}</p>
+         <Link to ='/daraz-detail' state={cards}>View Detail</Link>
         </div>
 
         
