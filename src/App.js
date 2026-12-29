@@ -15,6 +15,9 @@ import StudentForm from './StudentDetails'
 import State from './State' 
 import Popup from './Popup'
 import DarazPopup from './DarazPopup'
+import UseEffect from './UseEffect'
+import StudentManagementSystem from './StudentManagementSystem'
+import StudentInfo from './StudentInfo'
 
 export default function App() {
   return (
@@ -32,7 +35,7 @@ export default function App() {
 
     <BrowserRouter>
     <Routes>
-      <Route path='/' element={<Product/>}/>
+      {/* <Route path='/' element={<Product/>}/> */}
       <Route path='/home' element={<Footer/>}/>
       <Route path='/detail-page' element={<DetailPage/>}/>
       <Route path='/render' element={<Rendering/>}/>
@@ -42,6 +45,9 @@ export default function App() {
       <Route path='/state' element={<State/>}/>
       <Route path='/popup' element= {<Popup/>}/>
       <Route path='/darazpopup' element= {<DarazPopup/>}/>
+      <Route path='/effect' element={<UseEffect/>}/>
+      <Route path='' element={<StudentManagementSystem/>}/>
+      <Route path='/student-info' element={<StudentInfo/>}/>
     </Routes>
     </BrowserRouter>
     
