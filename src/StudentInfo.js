@@ -1,5 +1,5 @@
 
-import React from 'react'
+import React, {useState} from 'react'
 import { useLocation, Link } from 'react-router-dom'
 
 export default function StudentInfo() {
@@ -14,7 +14,7 @@ export default function StudentInfo() {
       <h3>Program: {student.program}</h3>
       <h3>Semester: {student.semester}</h3>
       <h3>College: {student.college}</h3>
-      <Link to="/" style={{border: "2px solid white", backgroundColor: "red", color: "white", borderRadius: "8px"}}>Back to Dashboard</Link>
+      <Link to="/" style={{border: "2px solid white", backgroundColor: "red", color: "white", borderRadius: "8px", textDecoration: "none"}}>Back to Dashboard</Link>
 
     </div>
   )
